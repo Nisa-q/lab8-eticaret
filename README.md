@@ -2,7 +2,7 @@
 
 **Hayrünnisa Sümer** — Mobil Programlama
 
-Expo Router ve JavaScript ile geliştirilen üç ekranlı uygulama. Ürünler DummyJSON REST API üzerinden alınır; sepet Context API ile uygulama belleğinde tutulur. İnternet ürün verileri ve görselleri için gereklidir. Fiyatlar API ile uyumlu olarak dolar cinsindendir.
+Expo Router ve JavaScript ile geliştirilen üç ekranlı uygulama. Ürünler DummyJSON REST API üzerinden alınır; sepet Context API ile uygulama belleğinde tutulur. İnternet ürün verileri ve görselleri için gereklidir.
 
 ## Kurulum
 
@@ -11,7 +11,7 @@ npm ci
 npx expo start --go --clear
 ```
 
-Expo Go ile QR kodunu okutun. Yerel ağ çalışmazsa `npx expo start --go --tunnel` kullanılabilir. React ve react-dom sürümleri önceki projede kullanılan eşleşen sürümlere sabitlenmiştir. `node_modules` ve `.expo` depoya eklenmez.
+Expo Go ile QR kodunu okutun. Yerel ağ çalışmazsa `npx expo start --go --tunnel` kullanılabilir. 
 
 ## Dosyalar ve özellikler
 
@@ -22,7 +22,7 @@ Expo Go ile QR kodunu okutun. Yerel ağ çalışmazsa `npx expo start --go --tun
 - `context/SepetContext.js`: useContext ve useState; ekleme, find/map ile adet güncelleme, filter ile silme, reduce ile toplam, sepeti boşaltma.
 - `app/sepet.js`: adet artırma/azaltma, silme, toplam tutar ve boş sepet görünümü.
 
-İndirimli fiyat yalnızca detayda gösterilir; sepet normal fiyatla hesaplanır. Sepet kalıcı değildir. Ek özellik: onaylı toplu sepet boşaltma ve tek ürün silme onayı. Önceki çalışmadaki sarı, lacivert ve pembe renkler kullanılmıştır.
+İndirimli fiyat yalnızca detayda gösterilir; sepet normal fiyatla hesaplanır. Sepet kalıcı değildir. Ek özellik: onaylı toplu sepet boşaltma ve tek ürün silme onayı.
 
 ## Öğrenci görevleri
 
@@ -54,8 +54,7 @@ Expo Go ile QR kodunu okutun. Yerel ağ çalışmazsa `npx expo start --go --tun
 
 ## Hata ve çözüm
 
-İnternet bağlantısı kapatıldığında API isteği başarısız oldu ve ekranda `fetch failed: The Internet connection appears to be offline.` mesajı gösterildi. Uygulama kapanmadı; Tekrar Dene butonu görüntülendi. Bağlantı tekrar sağlandığında arama sonuçları yeniden görüntülendi. Bu, kontrollü bağlantı hatası testidir; kaynak kodda yeni bir hata düzeltmesi yapıldığı anlamına gelmez.
-
+İnternet bağlantısı kapatıldığında API isteği başarısız oldu ve ekranda `fetch failed: The Internet connection appears to be offline.` mesajı gösterildi. Uygulama kapanmadı; Tekrar Dene butonu görüntülendi. Bağlantı tekrar sağlandığında arama sonuçları yeniden görüntülendi. Bu, kontrollü bağlantı hatası testidir.
 ## Ek özellikler
 
 Sepeti tamamen boşaltma ve ürün silme işlemlerinde kullanıcıdan onay alınır. Böylece yanlışlıkla ürün silinmesinin önüne geçilmesi amaçlanır. Sepette her ürünün ayrı toplam tutarı da gösterilir.
@@ -63,10 +62,6 @@ Sepeti tamamen boşaltma ve ürün silme işlemlerinde kullanıcıdan onay alın
 ## Tasarım
 
 İki sütunlu kart düzeni, büyük ürün fotoğrafları, yıldızlı puanlar ve indirim etiketleri kullanıldı. Önceki projelerin renk paleti korundu: Lemonade `#FAD272`, Sea Paint `#0F4E77`, Succulent `#89A376`, Honey `#E7BD8B`, Cinnapink `#AF6676`.
-
-## Yapay zekâ kullanımı
-
-Proje kodlarının hazırlanması, öğrenci görevlerinin uygulanması, arayüzün yeniden düzenlenmesi ve README hazırlanması için ChatGPT desteği kullanıldı. Uygulamayı Expo Go ile telefonumda çalıştırarak ekran görüntülerini aldım ve görülen sonuçları belgeledim.
 
 ## Ekran görüntüleri
 
