@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "E-Ticaret Mağazam",
+    "slug": "eticaret-lab",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "eticaretlab",
+    "plugins": [
+      "expo-router",
+      "expo-font"
+    ],
+    "userInterfaceStyle": "light"
+  }
+}
